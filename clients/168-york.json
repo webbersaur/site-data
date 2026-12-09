@@ -1,19 +1,25 @@
 {
-  "posted": "2026-12-03",
+  "posted": "2026-12-09",
   "expires": "2026-12-06T23:59:59-05:00",
   "heading": "This Week at 168",
   "items": [
     {
+      "name": "Happy Wednesday!"
+    },
+    {
+      "name": "Tacky Trivia tonight with Duff 8pm"
+    },
+    {
       "name": "Happy Hour 4-8"
     },
     {
-      "name": "$5 Bud/Bud Light/Coors Lgt/PBR/Michilob Ultra"
+      "name": "$5 Bud/Bud Light/Miller Light/Coors Light/PBR/Michelob Ultra"
     },
     {
       "name": "$7 House Cocktails and Wines"
     },
     {
-      "name": "Tonight's Specials:"
+      "name": "Tonight's Specials"
     },
     {
       "name": "Choripán (The Argentine Sausage Hot Dog) $14 with Mozz chesse $16"
@@ -23,12 +29,6 @@
     },
     {
       "name": "Chicken Enchiladas $18 - Three chicken enchiladas topped with salsa verde, cheese and crema, served with Mexican rice and a fried egg."
-    },
-    {
-      "name": "Karaoke with Nick and Scott 9.30"
-    },
-    {
-      "name": "Happy Thursday!"
     }
   ]
 }
